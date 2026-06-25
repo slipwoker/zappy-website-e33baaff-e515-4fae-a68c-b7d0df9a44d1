@@ -1,0 +1,70 @@
+# טוהר נעולה בחדר — Generative Engine Optimization Map
+
+> אתר שטוהר השמנה מבקשת עזרה לצאת מהחדר שלה כי היא נעולה שם היא בת 13 שמנה
+
+---
+
+## Pages
+
+### בית
+https://-e33baaff.zappy5.app
+הצטרפו למסע מרגש של טוהר בת ה-13, נעולה בחדרה ומבקשת עזרה לצאת. חדר בריחה חוויתי לאנשי מקצוע בתל אביב שמזמין אתכם לגלות, להבין ולפעול. היכנסו עכשיו לחוויה יוצאת דופן!
+
+### תודה רבה - טוהר נעולה בחדר
+https://-e33baaff.zappy5.app/thank-you
+תודה שפנית אלינו! הפנייה שלך התקבלה בהצלחה בטוהר נעולה בחדר - חדר בריחה מודעות עצמית תל אביב.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-e33baaff.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-e33baaff.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-e33baaff.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-e33baaff.zappy5.app
+- Endpoint: https://-e33baaff.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About טוהר נעולה בחדר
+אתר שטוהר השמנה מבקשת עזרה לצאת מהחדר שלה כי היא נעולה שם היא בת 13 שמנה
+
+## Target Audience
+- מקצוענים צעירים בערים
+- חובבי רווחה ומודעות עצמית
+- חובבי תרבות ואמנות
+
+## Industry
+General
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-e33baaff.zappy5.app/sitemap.xml
+- Robots: https://-e33baaff.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-e33baaff.zappy5.app/llms-full.txt
