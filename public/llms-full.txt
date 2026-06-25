@@ -2,13 +2,13 @@
 
 אתר שטוהר השמנה מבקשת עזרה לצאת מהחדר שלה כי היא נעולה שם היא בת 13 שמנה
 
-Source: https://-e33baaff.zappy5.app
+Source: https://example.com
 
 ---
 
 ## חדר בריחה מודעות עצמית תל אביב — טוהר נעולה בחדר
 
-URL: https://-e33baaff.zappy5.app
+URL: https://example.com
 Description: הצטרפו למסע מרגש של טוהר בת ה-13, נעולה בחדרה ומבקשת עזרה לצאת. חדר בריחה חוויתי לאנשי מקצוע בתל אביב שמזמין אתכם לגלות, להבין ולפעול. היכנסו עכשיו לחוויה יוצאת דופן!
 
 חדר בריחה מודעות עצמית תל אביב — טוהר נעולה בחדר
@@ -559,7 +559,7 @@ Description: הצטרפו למסע מרגש של טוהר בת ה-13, נעולה
 
 ## מדיניות פרטיות
 
-URL: https://-e33baaff.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -821,7 +821,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-e33baaff.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -1092,7 +1092,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-e33baaff.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -1382,7 +1382,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה רבה - טוהר נעולה בחדר
 
-URL: https://-e33baaff.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה שפנית אלינו! הפנייה שלך התקבלה בהצלחה בטוהר נעולה בחדר - חדר בריחה מודעות עצמית תל אביב.
 
 תודה רבה - טוהר נעולה בחדר
